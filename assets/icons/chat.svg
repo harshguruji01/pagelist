@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="guruchat_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#8B5CF6" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  
+  <!-- Outer Rounded Container -->
+  <rect x="10" y="10" width="80" height="80" rx="24" fill="url(#guruchat_grad)" filter="url(#glow)" />
+  
+  <!-- Modern Chat Bubble with Signal Waves -->
+  <path d="M30 45C30 36.7157 36.7157 30 45 30H55C63.2843 30 70 36.7157 70 45V51C70 59.2843 63.2843 66 55 66H42L32 72V63.5C30.7456 61.5977 30 59.384 30 57V45Z" fill="white" />
+  
+  <!-- Pulse Dots -->
+  <circle cx="43" cy="48" r="3" fill="#6366F1" />
+  <circle cx="50" cy="48" r="3" fill="#8B5CF6" />
+  <circle cx="57" cy="48" r="3" fill="#EC4899" />
+</svg>

@@ -1,0 +1,380 @@
+{
+  "ecosystem": "WebGuruJi",
+  "directoryUrl": "https://pagelist.webguruji.online/",
+  "lastVerified": "2026-12-07",
+  "categories": [
+    "All Websites",
+    "Official Websites",
+    "Artificial Intelligence",
+    "Education & Learning",
+    "Entertainment",
+    "Music & Audio",
+    "Communication",
+    "Shopping & Store",
+    "News & Information",
+    "Search & Discovery",
+    "Other Services"
+  ],
+  "pages": [
+    {
+      "id": "webguruji-main",
+      "name": "HarshGuruJi",
+      "url": "https://webguruji.online/",
+      "logo": "assets/icons/webguruji.png",
+      "category": "Official Websites",
+      "shortDescription": "The central digital portal for the entire WebGuruJi ecosystem, uniting free online tools, AI, NCERT books, apps, and games.",
+      "fullDescription": "Browse the flagship HarshGuruJi gateway to launch learning hubs, access browser utilities, explore software releases, and navigate all connected public platforms from one home.",
+      "features": [
+        "Central Ecosystem Gateway",
+        "Quick Launch Bento Hub",
+        "Free Web Utilities Access",
+        "PWA Offline Support"
+      ],
+      "whyVisit": "Visit HarshGuruJi as your starting point to explore the full ecosystem, read announcements, and jump directly into study resources, AI tools, and software releases.",
+      "tags": ["official", "portal", "home", "webguruji", "harshguruji", "ecosystem", "hub"],
+      "featured": true,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "guru-ai",
+      "name": "GuruAI",
+      "url": "https://ai.webguruji.online/",
+      "logo": "assets/icons/guruai.png",
+      "category": "Artificial Intelligence",
+      "shortDescription": "A free AI-powered conversational assistant built for students, coding help, and everyday productivity in Hindi and English.",
+      "fullDescription": "Chat with GuruAI to get clear explanations for study topics, debug code, draft content, and solve general knowledge questions with fast, accessible responses.",
+      "features": [
+        "AI Chat Assistant",
+        "Hindi & English Support",
+        "Coding & Study Help",
+        "Smart Explanations"
+      ],
+      "whyVisit": "Visit GuruAI when you need instant, easy-to-understand explanations for school subjects, programming questions, or everyday productivity tasks without complexity.",
+      "tags": ["ai", "artificial intelligence", "chatbot", "assistant", "coding", "study", "hindi", "english"],
+      "featured": true,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "guru-books",
+      "name": "HarshGuruJi Books",
+      "url": "https://books.webguruji.online/",
+      "logo": "assets/icons/books.png",
+      "category": "Education & Learning",
+      "shortDescription": "Free digital library of NCERT textbooks, chapter guides, solutions, and study materials for Classes 1 to 12.",
+      "fullDescription": "Read NCERT textbooks online, browse organized class and subject catalogs, and access study guides in both Hindi and English for school and board exam preparation.",
+      "features": [
+        "NCERT Classes 1–12",
+        "Chapter Guides & Solutions",
+        "Hindi & English Medium",
+        "Free Online Reading"
+      ],
+      "whyVisit": "Visit HarshGuruJi Books to quickly find and read official NCERT textbooks and chapter-wise study materials without paywalls or cluttered downloads.",
+      "tags": ["books", "ncert", "study", "education", "textbooks", "students", "class 10", "class 12", "learning"],
+      "featured": true,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "guru-store",
+      "name": "GuruStore",
+      "url": "https://store.webguruji.online/",
+      "logo": "assets/icons/store.png",
+      "category": "Shopping & Store",
+      "shortDescription": "An organized digital marketplace for discovering and downloading reviewed Android apps, games, and software tools.",
+      "fullDescription": "Explore curated app listings with version details, release notes, and direct APK download links for WebGuruJi software and trusted third-party tools.",
+      "features": [
+        "Reviewed APK Releases",
+        "Curated App Catalog",
+        "Detailed Release Pages",
+        "Direct Software Downloads"
+      ],
+      "whyVisit": "Visit GuruStore to safely discover and download Android applications, desktop installers, and utility software curated within the WebGuruJi ecosystem.",
+      "tags": ["store", "apps", "apk", "downloads", "software", "android", "marketplace"],
+      "featured": true,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "guru-chat",
+      "name": "GuruChat",
+      "url": "https://chat.webguruji.online/",
+      "logo": "assets/icons/chat.svg",
+      "category": "Communication",
+      "shortDescription": "Real-time messaging and community platform for instant chat, voice notes, document sharing, and social discovery.",
+      "fullDescription": "Connect with friends and community members through responsive real-time messaging, share voice notes and files, manage user profiles, and control privacy settings.",
+      "features": [
+        "Real-Time Messaging",
+        "Voice Notes & Media",
+        "Document Sharing",
+        "User Profiles & Discovery"
+      ],
+      "whyVisit": "Visit GuruChat to communicate in real time across desktop and mobile, share files or voice messages, and connect with the WebGuruJi community.",
+      "tags": ["chat", "messaging", "community", "social", "voice notes", "communication", "chatbase"],
+      "featured": true,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "guru-search",
+      "name": "Guru Search",
+      "url": "https://search.webguruji.online/",
+      "logo": "assets/icons/search.svg",
+      "category": "Search & Discovery",
+      "shortDescription": "A fast, clean, privacy-respecting web and image search engine built for distraction-free discovery.",
+      "fullDescription": "Search the web and images through a lightweight, uncluttered interface designed to deliver quick results without intrusive tracking.",
+      "features": [
+        "Fast Web Search",
+        "Image Search Support",
+        "Privacy-Respecting Design",
+        "Clean Distraction-Free UI"
+      ],
+      "whyVisit": "Visit Guru Search when you want a fast, clean search experience for web pages and images without bloated ad clutter.",
+      "tags": ["search", "web search", "images", "privacy", "discovery", "engine"],
+      "featured": true,
+      "verified": true,
+      "dateAdded": "2026-12-07"
+    },
+    {
+      "id": "guru-music",
+      "name": "Guru Music",
+      "url": "https://music.webguruji.online/",
+      "logo": "assets/icons/music.png",
+      "category": "Music & Audio",
+      "shortDescription": "A sleek web music streaming experience built to help you discover tracks, explore genres, and enjoy uninterrupted audio.",
+      "fullDescription": "Stream music directly in your browser, browse curated audio collections, and enjoy a responsive player interface tailored for desktop and mobile listening.",
+      "features": [
+        "Browser Audio Streaming",
+        "Track & Mood Discovery",
+        "Responsive Web Player",
+        "Clean Listening Interface"
+      ],
+      "whyVisit": "Visit Guru Music to discover new sounds and stream music directly from your browser in a modern, distraction-free audio player.",
+      "tags": ["music", "audio", "streaming", "songs", "player", "entertainment"],
+      "featured": false,
+      "verified": true,
+      "dateAdded": "2026-12-06"
+    },
+    {
+      "id": "guru-news",
+      "name": "GuruNEWS",
+      "url": "https://news.webguruji.online/",
+      "logo": "assets/icons/news.svg",
+      "category": "News & Information",
+      "shortDescription": "National (India) and international news coverage from verified sources, free and accessible with no login required.",
+      "fullDescription": "Stay informed with organized national and global headlines, current affairs updates, and clean article reading without account walls.",
+      "features": [
+        "National & Global News",
+        "Verified News Sources",
+        "No Login Required",
+        "Fast Headline Browsing"
+      ],
+      "whyVisit": "Visit GuruNEWS to catch up on verified Indian and international news stories quickly in a clean, login-free reading experience.",
+      "tags": ["news", "india", "world", "headlines", "current affairs", "information"],
+      "featured": false,
+      "verified": true,
+      "dateAdded": "2026-12-07"
+    },
+    {
+      "id": "prime-yt",
+      "name": "Prime YT",
+      "url": "https://prime.yt.webguruji.online/",
+      "logo": "assets/icons/primeyt.png",
+      "category": "Entertainment",
+      "shortDescription": "Ad-free YouTube client for Android featuring 1080p DASH streaming, SponsorBlock, Background Audio, and Picture-in-Picture.",
+      "fullDescription": "Learn about Prime YT v1.2.0, inspect its playback capabilities, and download the Android APK for smooth, ad-free video and background audio playback.",
+      "features": [
+        "1080p DASH Streaming",
+        "SponsorBlock Integration",
+        "Background Audio Playback",
+        "Picture-in-Picture Mode"
+      ],
+      "whyVisit": "Visit Prime YT to download the ad-free Android video player built for uninterrupted watching, background listening, and Picture-in-Picture multitasking.",
+      "tags": ["youtube", "video", "android", "prime yt", "streaming", "entertainment", "pip"],
+      "featured": false,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "explore-discover",
+      "name": "HarshGuruJi Explore",
+      "url": "https://webguruji.online/explore/",
+      "logo": "assets/icons/explore.svg",
+      "category": "Search & Discovery",
+      "shortDescription": "Gateway to global knowledge featuring curated educational platforms, developer docs, science portals, and research archives.",
+      "fullDescription": "Discover vetted resources across AI tools, cybersecurity labs, space agencies, Open Library books, and Crossref research papers in one searchable catalog.",
+      "features": [
+        "Global Knowledge Directory",
+        "Developer & AI Resources",
+        "Open Library & Research",
+        "Instant Tag Filtering"
+      ],
+      "whyVisit": "Visit HarshGuruJi Explore to discover trusted global learning platforms, scientific archives, and developer documentation from one curated hub.",
+      "tags": ["explore", "discover", "knowledge", "research", "science", "developer", "directory"],
+      "featured": false,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "free-tools",
+      "name": "Free Online Tools",
+      "url": "https://webguruji.online/free-tools/",
+      "logo": "assets/icons/tools.svg",
+      "category": "Other Services",
+      "shortDescription": "Browser-based utility suite including JSON formatter, password generator, Base64 encoder, word counter, and calculators.",
+      "fullDescription": "Run everyday developer and productivity utilities directly in your browser—format JSON, convert text case, encode Base64, generate strong passwords, and calculate BMI or percentages.",
+      "features": [
+        "JSON & Base64 Tools",
+        "Password Generator",
+        "Word & Case Converter",
+        "BMI & Percentage Calculators"
+      ],
+      "whyVisit": "Visit Free Online Tools whenever you need fast, zero-install browser utilities for coding, writing, formatting, or quick calculations.",
+      "tags": ["tools", "utilities", "json", "base64", "password", "calculator", "developer"],
+      "featured": false,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "gaming-hub",
+      "name": "HarshGuruJi Gaming Hub",
+      "url": "https://webguruji.online/gaming-hub/",
+      "logo": "assets/icons/gaming.svg",
+      "category": "Entertainment",
+      "shortDescription": "Play free browser games with zero downloads, including Snake, Tic Tac Toe, Memory Match, and Quiz India.",
+      "fullDescription": "Launch instant HTML5 arcade and brain games directly in your browser across mobile and desktop without installing any apps.",
+      "features": [
+        "Zero-Download Web Games",
+        "Snake & Tic Tac Toe",
+        "Memory Match & Quiz India",
+        "Mobile & Desktop Friendly"
+      ],
+      "whyVisit": "Visit the Gaming Hub for quick, lightweight browser games and interactive quizzes whenever you want a fun break right in your browser.",
+      "tags": ["games", "gaming", "arcade", "snake", "quiz", "entertainment", "browser games"],
+      "featured": false,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "learning-hub",
+      "name": "HarshGuruJi Learning Hub",
+      "url": "https://webguruji.online/learning-hub/",
+      "logo": "assets/icons/learning.svg",
+      "category": "Education & Learning",
+      "shortDescription": "Structured study notes, NCERT textbooks for Classes 1–12, interactive GK quizzes, and exam preparation guides.",
+      "fullDescription": "Access organized class-wise notes, PDF libraries, revision strategies, and interactive quizzes designed to make school and competitive study more approachable.",
+      "features": [
+        "Class-Wise Study Notes",
+        "Interactive GK Quizzes",
+        "Exam Revision Guides",
+        "PDF Learning Library"
+      ],
+      "whyVisit": "Visit the Learning Hub to combine structured study notes, NCERT resources, and interactive quizzes for smarter, more organized exam preparation.",
+      "tags": ["learning", "study", "notes", "quiz", "ncert", "exam", "education"],
+      "featured": false,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "insights-wisdom",
+      "name": "HarshGuruJi Insights",
+      "url": "https://webguruji.online/insights/",
+      "logo": "assets/icons/insights.svg",
+      "category": "News & Information",
+      "shortDescription": "Thoughtful articles on philosophy, cognitive science, personal growth, mindfulness, and creative thinking.",
+      "fullDescription": "Read long-form reflections and practical guides on focus, mental models, mindful living, and personal development in a calm reader layout.",
+      "features": [
+        "Cognitive Science Articles",
+        "Mindfulness & Focus",
+        "Personal Growth Guides",
+        "Clean Reader Experience"
+      ],
+      "whyVisit": "Visit HarshGuruJi Insights to read thoughtful essays on mindset, learning psychology, and practical wisdom for daily life.",
+      "tags": ["insights", "articles", "mindfulness", "philosophy", "growth", "reading"],
+      "featured": false,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "daily-special",
+      "name": "HarshGuruJi Daily Special",
+      "url": "https://webguruji.online/daily-special/",
+      "logo": "assets/icons/daily.svg",
+      "category": "News & Information",
+      "shortDescription": "Today in History highlights, curated daily trivia, scientific milestones, and inspiring daily quotes.",
+      "fullDescription": "Check in daily for historical events that happened on this date, science facts, and motivating thoughts refreshed for each calendar day.",
+      "features": [
+        "Today in History",
+        "Daily Science Milestones",
+        "Curated Daily Trivia",
+        "Inspiring Daily Quotes"
+      ],
+      "whyVisit": "Visit Daily Special for a quick, enriching dose of history, science milestones, and curated trivia every single day.",
+      "tags": ["daily", "history", "trivia", "facts", "quotes", "science"],
+      "featured": false,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "best-of-harshguruji",
+      "name": "Best of HarshGuruJi",
+      "url": "https://webguruji.online/best/",
+      "logo": "assets/icons/best.svg",
+      "category": "Official Websites",
+      "shortDescription": "Curated showcase of flagship WebGuruJi platforms including GuruAI, GuruStore apps, NCERT library, and top tools.",
+      "fullDescription": "View the standout highlights of the ecosystem in one curated collection, making it effortless for first-time visitors to see the strongest tools.",
+      "features": [
+        "Flagship Platform Picks",
+        "Top Educational Tools",
+        "Curated App Highlights",
+        "Fast Ecosystem Overview"
+      ],
+      "whyVisit": "Visit Best of HarshGuruJi if you want a hand-picked tour of the highest-impact AI, learning, and utility platforms in the ecosystem.",
+      "tags": ["best", "curated", "highlights", "flagship", "official"],
+      "featured": false,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "contributors-portal",
+      "name": "HarshGuruJi Contributors",
+      "url": "https://webguruji.online/contributor/",
+      "logo": "assets/icons/contributor.svg",
+      "category": "Official Websites",
+      "shortDescription": "Meet the developers, writers, editors, and open-source contributors powering the WebGuruJi ecosystem.",
+      "fullDescription": "Explore contributor profiles, recognition initiatives, and pathways to collaborate on educational content, code, and community projects.",
+      "features": [
+        "Contributor Directory",
+        "Creator Recognition",
+        "Community Collaboration",
+        "Open-Source Pathways"
+      ],
+      "whyVisit": "Visit the Contributors portal to see the creators behind the ecosystem or learn how you can contribute your skills and build a public portfolio.",
+      "tags": ["contributors", "team", "creators", "community", "open source", "official"],
+      "featured": false,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    },
+    {
+      "id": "about-harshguruji",
+      "name": "About HarshGuruJi",
+      "url": "https://webguruji.online/about/",
+      "logo": "assets/icons/about.svg",
+      "category": "Official Websites",
+      "shortDescription": "Learn about the mission, founder story, editorial standards, and privacy-first vision behind WebGuruJi.",
+      "fullDescription": "Discover how Harsh Patel founded HarshGuruJi, the principles guiding its free educational tools, and the ecosystem's commitment to accessible technology.",
+      "features": [
+        "Mission & Vision",
+        "Founder Story",
+        "Editorial Standards",
+        "Privacy-First Commitment"
+      ],
+      "whyVisit": "Visit About HarshGuruJi to understand the story, values, and quality standards behind every website in the WebGuruJi ecosystem.",
+      "tags": ["about", "mission", "founder", "harsh patel", "official", "privacy"],
+      "featured": false,
+      "verified": true,
+      "dateAdded": "2026-11-08"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found | PageList</title>
+  <meta name="description" content="The requested page could not be found on PageList. Return to the WebGuruJi website directory." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .not-found-wrap {
+      min-height: calc(100vh - 160px);
+      display: grid;
+      place-items: center;
+      padding: 48px 20px;
+      text-align: center;
+    }
+    .not-found-card {
+      max-width: 540px;
+      padding: 42px 30px;
+      border-radius: var(--radius-xl);
+      border: 1.5px solid var(--border-strong);
+      background: var(--surface-card);
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow-card), var(--shadow-glow);
+    }
+    .not-found-code {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(3.5rem, 10vw, 5.5rem);
+      font-weight: 800;
+      line-height: 1;
+      margin: 14px 0 10px;
+      background: linear-gradient(95deg, var(--electric), var(--cyan), var(--purple));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .not-found-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="/" class="brand-link" aria-label="PageList Home">
+        <img src="assets/pagelist-logo.png" alt="PageList" class="brand-logo-full" width="160" height="46" />
+        <span class="brand-logo-compact">
+          <img src="assets/pagelist-icon.png" alt="PageList Icon" width="34" height="34" />
+          <span class="brand-compact-text">Page<span>List</span></span>
+        </span>
+      </a>
+      <a href="/" class="btn-outline btn-sm">Back to Directory</a>
+    </div>
+  </header>
+
+  <main class="not-found-wrap">
+    <div class="not-found-card">
+      <img src="assets/pagelist-icon.png" alt="PageList" width="64" height="64" style="margin-inline:auto;" />
+      <div class="not-found-code">404</div>
+      <h1 class="section-title">Page Not Found</h1>
+      <p class="hero-subtitle" style="margin-top:10px; margin-bottom:0;">
+        The PageList route you requested does not exist or may have moved. Explore the full WebGuruJi directory from the homepage.
+      </p>
+      <div class="not-found-actions">
+        <a href="/" class="btn-outline btn-primary">Return to PageList</a>
+        <a href="https://webguruji.online/" target="_blank" rel="noopener noreferrer" class="btn-outline">Visit Main Website &nearr;</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

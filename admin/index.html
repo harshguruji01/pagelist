@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PageList Admin — Directory Manager</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .admin-wrap {
+      padding: 36px 0 72px;
+    }
+    .login-gate {
+      max-width: 440px;
+      margin: 64px auto;
+      padding: 32px;
+      border-radius: var(--radius-xl);
+      border: 1.5px solid var(--border-strong);
+      background: var(--surface-card);
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow-card), var(--shadow-glow);
+    }
+    .login-gate h1 {
+      margin: 12px 0 6px;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 1.55rem;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .form-group label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+    .form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border-subtle);
+      background: var(--surface-input);
+      color: var(--text-primary);
+      font-size: 0.94rem;
+      outline: none;
+      transition: border-color var(--transition);
+    }
+    .form-control:focus {
+      border-color: var(--cyan);
+    }
+    textarea.form-control {
+      min-height: 76px;
+      resize: vertical;
+    }
+    .error-msg {
+      color: #F87171;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin: 0 0 12px;
+    }
+    .admin-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .admin-grid {
+      display: grid;
+      grid-template-columns: 420px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .admin-panel {
+      padding: 24px;
+      border-radius: var(--radius-lg);
+      border: 1.5px solid var(--border-subtle);
+      background: var(--surface-card);
+      backdrop-filter: blur(16px);
+      box-shadow: var(--shadow-card);
+    }
+    .admin-panel h2 {
+      margin: 0 0 16px;
+      font-size: 1.18rem;
+    }
+    .admin-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .admin-item {
+      padding: 16px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-glass);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .admin-item-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      flex: 1;
+    }
+    .admin-item-info img {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    .admin-item-url {
+      font-size: 0.8rem;
+      color: var(--cyan);
+      word-break: break-all;
+    }
+    .admin-item-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+    .checkbox-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .export-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+      padding: 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-strong);
+      background: rgba(40, 107, 255, 0.08);
+    }
+    @media (max-width: 1024px) {
+      .admin-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="../" class="brand-link" aria-label="PageList Home">
+        <img src="../assets/pagelist-logo.png" alt="PageList" class="brand-logo-full" width="150" height="44" />
+        <span class="brand-logo-compact">
+          <img src="../assets/pagelist-icon.png" alt="PageList" width="32" height="32" />
+          <span class="brand-compact-text">Page<span>List</span></span>
+        </span>
+      </a>
+      <div class="nav-actions">
+        <a href="../" class="btn-outline btn-sm">View Public Directory</a>
+        <button type="button" id="adminLogoutBtn" class="btn-outline btn-sm" hidden>Sign Out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container admin-wrap">
+    <!-- Login Gate -->
+    <section id="loginGate" class="login-gate">
+      <img src="../assets/pagelist-icon.png" alt="PageList" width="48" height="48" />
+      <h1>PageList Admin</h1>
+      <p class="card-short-desc" style="margin-bottom:20px;">
+        Sign in to manage live domains, categories, and featured websites in <code>data/pages.json</code>.
+      </p>
+
+      <form id="adminLoginForm">
+        <div class="form-group">
+          <label for="adminUsername">Username</label>
+          <input type="text" id="adminUsername" class="form-control" autocomplete="username" required />
+        </div>
+        <div class="form-group">
+          <label for="adminPassword">Password</label>
+          <input type="password" id="adminPassword" class="form-control" autocomplete="current-password" required />
+        </div>
+        <p id="loginError" class="error-msg" hidden>Invalid username or password.</p>
+        <button type="submit" class="btn-outline btn-primary" style="width:100%;">Unlock Admin Panel</button>
+      </form>
+    </section>
+
+    <!-- Admin Dashboard -->
+    <section id="adminDashboard" hidden>
+      <div class="admin-header">
+        <div>
+          <span class="section-eyebrow">Directory Management</span>
+          <h1 class="section-title">Manage Live Domains</h1>
+        </div>
+        <div class="toolbar-actions">
+          <span id="adminTotalCount" class="result-count">0 websites</span>
+        </div>
+      </div>
+
+      <div class="export-bar">
+        <button type="button" id="downloadJsonBtn" class="btn-outline btn-primary btn-sm">Download updated data/pages.json</button>
+        <button type="button" id="copyJsonBtn" class="btn-outline btn-sm">Copy JSON</button>
+        <button type="button" id="pushGithubBtn" class="btn-outline btn-sm">Push Directly to GitHub</button>
+        <button type="button" id="resetDefaultBtn" class="btn-outline btn-sm">Reload from Server</button>
+      </div>
+
+      <div class="admin-grid">
+        <!-- Add / Edit Form -->
+        <div class="admin-panel">
+          <h2 id="formHeading">Add New Live Website</h2>
+          <form id="siteForm">
+            <input type="hidden" id="editIndex" value="-1" />
+
+            <div class="form-group">
+              <label for="siteName">Website Name *</label>
+              <input type="text" id="siteName" class="form-control" placeholder="e.g. GuruStudy" required />
+            </div>
+
+            <div class="form-group">
+              <label for="siteUrl">Official Live URL *</label>
+              <input type="url" id="siteUrl" class="form-control" placeholder="https://example.webguruji.online/" required />
+            </div>
+
+            <div class="form-group">
+              <label for="siteCategory">Category *</label>
+              <select id="siteCategory" class="form-control" required></select>
+            </div>
+
+            <div class="form-group">
+              <label for="siteLogo">Logo Path</label>
+              <input type="text" id="siteLogo" class="form-control" value="assets/icons/explore.svg" placeholder="assets/icons/webguruji.png" />
+            </div>
+
+            <div class="form-group">
+              <label for="siteShortDesc">Short Description *</label>
+              <textarea id="siteShortDesc" class="form-control" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="siteFullDesc">What You Can Do *</label>
+              <textarea id="siteFullDesc" class="form-control" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="siteFeatures">Features (comma-separated) *</label>
+              <input type="text" id="siteFeatures" class="form-control" placeholder="AI Chat, Study Help, Fast Search" required />
+            </div>
+
+            <div class="form-group">
+              <label for="siteWhyVisit">Why Visit This Website? *</label>
+              <textarea id="siteWhyVisit" class="form-control" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="siteTags">Search Tags (comma-separated)</label>
+              <input type="text" id="siteTags" class="form-control" placeholder="study, notes, education" />
+            </div>
+
+            <div class="checkbox-row">
+              <label class="checkbox-label">
+                <input type="checkbox" id="siteFeatured" />
+                <span>Featured</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" id="siteVerified" checked />
+                <span>Verified Live</span>
+              </label>
+            </div>
+
+            <div style="display:flex; gap:10px;">
+              <button type="submit" id="saveSiteBtn" class="btn-outline btn-primary" style="flex:1;">Add Website</button>
+              <button type="button" id="cancelEditBtn" class="btn-outline" hidden>Cancel</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Existing Listings -->
+        <div class="admin-panel">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:14px;">
+            <h2 style="margin:0;">Active Directory Listings</h2>
+            <input type="search" id="adminFilterInput" class="form-control" style="max-width:240px; padding:8px 12px;" placeholder="Filter domains..." />
+          </div>
+          <div id="adminList" class="admin-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script src="admin.js" defer></script>
+</body>
+</html>
